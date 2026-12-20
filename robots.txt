@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://john-roufaeil.github.io/sitemap.xml
